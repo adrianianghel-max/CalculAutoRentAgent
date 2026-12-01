@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/CalculAutoRentAgent/app/static/css/main.bc6ccedf.css",
+    "main.css": "/CalculAutoRentAgent/app/static/css/main.c0194636.css",
     "static/js/565.dcd4f28f.chunk.js": "/CalculAutoRentAgent/app/static/js/565.dcd4f28f.chunk.js",
     "static/js/797.f8236d8a.chunk.js": "/CalculAutoRentAgent/app/static/js/797.f8236d8a.chunk.js",
     "static/js/52.3b8ee536.chunk.js": "/CalculAutoRentAgent/app/static/js/52.3b8ee536.chunk.js",
@@ -8,9 +8,9 @@
     "static/js/265.55c4a7e3.chunk.js": "/CalculAutoRentAgent/app/static/js/265.55c4a7e3.chunk.js",
     "static/js/172.b2e6cfbe.chunk.js": "/CalculAutoRentAgent/app/static/js/172.b2e6cfbe.chunk.js",
     "index.html": "/CalculAutoRentAgent/app/index.html",
-    "main.js.enc": "/CalculAutoRentAgent/app/static/js/main.9b898a2d.js.enc"
+    "main.js.enc": "/CalculAutoRentAgent/app/static/js/main.fa31661a.js.enc"
   },
   "entrypoints": [
-    "static/css/main.bc6ccedf.css"
+    "static/css/main.c0194636.css"
   ]
 }
